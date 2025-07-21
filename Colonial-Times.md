@@ -3,7 +3,7 @@
 ![Start thumb](https://github.com/pblsimpson3/SIW/blob/2-ColonialTimes/ct0_thumb.jpg)  
 https://github.com/pblsimpson3/SIW/blob/2-ColonialTimes/ColonialTimes_2-0-Start_LifeColonialAmerica.pdf  
 
-![Start Facts People](https://github.com/pblsimpson3/SIW/blob/2-ColonialTimes/ct0a_thumb.jpg)
+![Start Facts People](https://github.com/pblsimpson3/SIW/blob/2-ColonialTimes/ct0a_thumb.jpg) 
 https://github.com/pblsimpson3/SIW/blob/2-ColonialTimes/ColonialTimes_2-0a-Start_CLfacts_People.pdf  
 
 ![Start Facts Why Did They Come?](https://github.com/pblsimpson3/SIW/blob/2-ColonialTimes/ct0b_thumb.jpg)  
@@ -27,7 +27,7 @@ https://github.com/pblsimpson3/SIW/blob/2-ColonialTimes/ColonialTimes_2-2a-CL_As
 ![Back to 1646](https://github.com/pblsimpson3/SIW/blob/2-ColonialTimes/ct3_thumb.jpg)  
 https://github.com/pblsimpson3/SIW/blob/2-ColonialTimes/ColonialTimes_2-3-Back1646.pdf  
 
-![Spider Dinner](https://github.com/pblsimpson3/SIW/blob/2-ColonialTimes/ct3a_thumb.jpg) 
+![Spider Dinner](https://github.com/pblsimpson3/SIW/blob/2-ColonialTimes/ct3a_thumb.jpg)  
 https://github.com/pblsimpson3/SIW/blob/2-ColonialTimes/ColonialTimes_2-3a-SpiderDinner.pdf  
 
 ![CL Games](https://github.com/pblsimpson3/SIW/blob/2-ColonialTimes/ct4_thumb.jpg)  
