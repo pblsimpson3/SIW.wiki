@@ -1,4 +1,3 @@
-# Colonial Times
 
 Sequence of Colonial times webpages. Thumbnail image followed by full resolution PDF.   
 ![Start thumb](https://github.com/pblsimpson3/SIW/blob/2-ColonialTimes/ct0_thumb.jpg)  
