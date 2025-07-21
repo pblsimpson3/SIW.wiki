@@ -1,5 +1,5 @@
 
-Sequence of Colonial times webpages. Thumbnail image followed by full resolution PDF.   
+(2 of 4 SIW Components) Sequence of Colonial times webpages. Thumbnail image followed by full resolution PDF.   
 ![Start thumb](https://github.com/pblsimpson3/SIW/blob/2-ColonialTimes/ct0_thumb.jpg)  
 https://github.com/pblsimpson3/SIW/blob/2-ColonialTimes/ColonialTimes_2-0-Start_LifeColonialAmerica.pdf  
 
