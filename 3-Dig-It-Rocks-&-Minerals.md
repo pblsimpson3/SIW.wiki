@@ -2,8 +2,8 @@
 ![RM Start thumb](https://github.com/pblsimpson3/SIW/blob/main/rm0_thumb.jpg)   
 https://github.com/pblsimpson3/SIW/blob/main/DigIt_3-0-Start_ExploreRocksMinerals.pdf   
 
-![RM Rockhound thumb](https://github.com/pblsimpson3/SIW/blob/main/rm1_thumb.jpg) 
-https://github.com/pblsimpson3/SIW/blob/main/DigIt_3-1-Start_Rockhound.pdf 
+![RM Rockhound thumb](https://github.com/pblsimpson3/SIW/blob/main/rm1_thumb.jpg)  
+https://github.com/pblsimpson3/SIW/blob/main/DigIt_3-1-Start_Rockhound.pdf  
 
 ![RM 3 Types rocks thumb](https://github.com/pblsimpson3/SIW/blob/main/rm2_thumb.jpg)   
 https://github.com/pblsimpson3/SIW/blob/main/DigIt_3-2-ThreeTypesRocks.pdf   
