@@ -1,12 +1,12 @@
-3 of 4 SIW Components) Sequence of Dig It webpages. Thumbnail image followed by full resolution PDF.  
+(3 of 4 SIW Components) Sequence of Dig It webpages. Thumbnail image followed by full resolution PDF.  
 ![RM Start thumb](https://github.com/pblsimpson3/SIW/blob/main/rm0_thumb.jpg)   
 https://github.com/pblsimpson3/SIW/blob/main/DigIt_3-0-Start_ExploreRocksMinerals.pdf   
 
 ![RM Rockhound thumb](https://github.com/pblsimpson3/SIW/blob/main/rm1_thumb.jpg) 
 https://github.com/pblsimpson3/SIW/blob/main/DigIt_3-1-Start_Rockhound.pdf 
 
-![RM 3 Types rocks thumb](https://github.com/pblsimpson3/SIW/blob/main/rm2_thumb.jpg)  
-https://github.com/pblsimpson3/SIW/blob/main/DigIt_3-2-ThreeTypesRocks.pdf  
+![RM 3 Types rocks thumb](https://github.com/pblsimpson3/SIW/blob/main/rm2_thumb.jpg)   
+https://github.com/pblsimpson3/SIW/blob/main/DigIt_3-2-ThreeTypesRocks.pdf   
 
 ![RM Minerals thumb](https://github.com/pblsimpson3/SIW/blob/main/rm3_thumb.jpg)  
 https://github.com/pblsimpson3/SIW/blob/main/DigIt_3-3-Minerals.pdf     
