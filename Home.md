@@ -17,6 +17,11 @@ The SIW Project-Based Unit (PBU) is comprised of 4 major components. Use the Git
 ## 4 Simple Machines
 ![Simple Machines Start screen](https://github.com/pblsimpson3/SIW/blob/main/SimpleMachines_start_screencapture.png)
 
+## 5 
+
+## 6 iGuides 
+Project iTeach provided teacher resources to design & develop resources to implement PBUs. Funded by a MA DOE Technology Enhance grant.  
+
 ## External Links Update
 Links were updated in January 2008 to replace and update expired sites. The links have not been checked as of July 2025. 
 https://github.com/pblsimpson3/SIW/blob/main/SIWPBU_%20Link_index_update_Jan192008.pdf 
