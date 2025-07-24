@@ -25,7 +25,7 @@ Project iTeach provided teacher resources to design & develop resources to imple
 ![2 Activities - Passport](https://github.com/pblsimpson3/SIW/blob/iGuides/5_2passport_thumb200px.jpeg)
 ![3 Activities - Rollovers](https://github.com/pblsimpson3/SIW/blob/iGuides/5_3rollovers_thumb200px.jpeg)  
 
-![4 Activities - Choices ](https://github.com/pblsimpson3/SIW/blob/iGuides/5_4choices_thumb200px.jpeg)
+![4 Activities - Choices](https://github.com/pblsimpson3/SIW/blob/iGuides/5_4choices_thumb200px.jpeg)
 ![5 Activities - Rocks & Minerals](https://github.com/pblsimpson3/SIW/blob/iGuides/5_5rocksmineral_thumb200px.jpeg)
 ![6 Activities - Interactives](https://github.com/pblsimpson3/SIW/blob/iGuides/5_6interactive_thumb200px.jpeg)  
 
