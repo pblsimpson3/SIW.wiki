@@ -1,6 +1,6 @@
 Welcome to the SIW wiki!
 
-The SIW Project-Based Unit (PBU) is comprised of 4 major components. Use the GitHub SIW wiki to view the order of webpages for each component. Note links to external websites were updated in January 2008. 
+The SIW Project-Based Unit (PBU) is comprised of 4 major components and an end review. iGuides give annotated samples of unit activities and student work examples. Use the GitHub SIW wiki to view the order of webpages for each component. Note links to external websites were updated in January 2008. 
 
 ## Main Launch Screen 
 ![Saugus Iron Works Start Web Page](https://github.com/pblsimpson3/SIW/blob/main/SIW_main_screencapture.png)
@@ -20,7 +20,7 @@ The SIW Project-Based Unit (PBU) is comprised of 4 major components. Use the Git
 ## 5 End Review & SIW visit  
 
 ## 6 iGuides 
-Project iTeach provided teacher resources to design & develop resources to implement PBUs. Funded by a MA DOE Technology Enhance grant. 
+Project iTeach provided teacher resources to design & develop resources to implement PBUs. Funded by a MA DOE Technology Enhance grant.  
 ![1 Activities - Ranger Ron](https://github.com/pblsimpson3/SIW/blob/iGuides/5_1rangerron_thumb200px.jpeg)
 ![2 Activities - Passport](https://github.com/pblsimpson3/SIW/blob/iGuides/5_2passport_thumb200px.jpeg)
 ![3 Activities - Rollovers](https://github.com/pblsimpson3/SIW/blob/iGuides/5_3rollovers_thumb200px.jpeg)  
