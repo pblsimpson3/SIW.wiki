@@ -9,7 +9,13 @@ The SIW Project-Based Unit (PBU) is comprised of 4 major components. Use the Git
 ![Ranger Ron Introduction](https://github.com/pblsimpson3/SIW/blob/main/introduction_rangerron_start_screencapture.jpg)  
 
 ## 2 Colonial Times Screen
-![Colonial Times Start screen](https://github.com/pblsimpson3/SIW/blob/main/colonial_times_start_screencapture.jpg)
+![Colonial Times Start screen](https://github.com/pblsimpson3/SIW/blob/main/colonial_times_start_screencapture.jpg)  
+
+## 3 Dig It Rocks and Minerals
+![DigIt Start screen](https://github.com/pblsimpson3/SIW/blob/main/DigIt_start_screencapture.png)  
+
+## 4 Simple Machines
+![Simple Machines Start screen](https://github.com/pblsimpson3/SIW/blob/main/SimpleMachines_start_screencapture.png)
 
 ## External Links Update
 https://github.com/pblsimpson3/SIW/blob/main/SIWPBU_%20Link_index_update_Jan192008.pdf 
