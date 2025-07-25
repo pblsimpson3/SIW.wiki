@@ -25,7 +25,7 @@ https://github.com/pblsimpson3/SIW/wiki#4-simple-machines
 https://github.com/pblsimpson3/SIW/wiki/5-End-Review-&-SIW-Visit   
 
 ## 6 iGuides 
-Project iTeach provided teacher resources to design & develop resources to implement PBUs. Funded by a MA DOE Technology Enhance grant. 
+Project iTeach provided teacher resources to design & develop resources to implement PBUs. Funded by a MA DOE Technology Enhancement grant. 
 https://github.com/pblsimpson3/SIW/wiki/6-iGuides   
 ![1 Activities - Ranger Ron](https://github.com/pblsimpson3/SIW/blob/iGuides/5_1rangerron_thumb200px.jpeg)
 ![2 Activities - Passport](https://github.com/pblsimpson3/SIW/blob/iGuides/5_2passport_thumb200px.jpeg)
