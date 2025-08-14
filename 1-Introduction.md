@@ -36,6 +36,8 @@ https://github.com/pblsimpson3/SIW/blob/main/SIW_GreatAdventure_1-9-MeetSamLiz.p
 
 ![10- The Letter](https://github.com/pblsimpson3/SIW/blob/main/intro10_thumb.jpg)  
 https://github.com/pblsimpson3/SIW/blob/main/SIW_GreatAdventure_1-10-TheLetter.pdf 
+Original audio file was used flash player, audio narration captured then processed with Adobe Podcast Studio  
+https://github.com/pblsimpson3/SIW/blob/main/Letter_Samuel%26Elizabeth-CleanUp.wav  
  
 ![11- Time Warp](https://github.com/pblsimpson3/SIW/blob/main/intro11_thumb.jpg)  
 https://github.com/pblsimpson3/SIW/blob/main/SIW_GreatAdventure_1-11-TimeWarp.pdf 
