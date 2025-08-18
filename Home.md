@@ -2,6 +2,9 @@ Welcome to the SIW wiki!
 
 The SIW Project-Based Unit (PBU) is comprised of 4 major components and an end review. iGuides give annotated samples of unit activities and student work examples. Use the GitHub SIW wiki to view the order of webpages for each component. Note links to external websites were updated in January 2008. 
 
+Hear a AI generated podcast, _Can AI Resurrect an Old Curriculum?_, explaining the development process and the deeper learning impact on students.   
+https://vimeo.com/1110285553    
+
 ## Main Launch Screen 
 ![Saugus Iron Works Start Web Page](https://github.com/pblsimpson3/SIW/blob/main/SIW_main_screencapture.png)  
 
