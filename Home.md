@@ -10,7 +10,7 @@ https://vimeo.com/1110285553
 
 ## 1 Introduction 
 ![Ranger Ron Introduction](https://github.com/pblsimpson3/SIW/blob/main/introduction_rangerron_start_screencapture.jpg)  
-https://github.com/pblsimpson3/SIW/wiki#1-introduction  
+https://github.com/pblsimpson3/SIW/wiki/1-Introduction     
 
 ## 2 Colonial Times Screen
 ![Colonial Times Start screen](https://github.com/pblsimpson3/SIW/blob/main/colonial_times_start_screencapture.jpg)  
