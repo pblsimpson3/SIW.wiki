@@ -14,15 +14,16 @@ https://github.com/pblsimpson3/SIW/wiki/1-Introduction
 
 ## 2 Colonial Times Screen
 ![Colonial Times Start screen](https://github.com/pblsimpson3/SIW/blob/main/colonial_times_start_screencapture.jpg)  
-https://github.com/pblsimpson3/SIW/wiki#2-colonial-times-screen   
+https://github.com/pblsimpson3/SIW/wiki/2-Colonial-Times    
 
 ## 3 Dig It Rocks and Minerals
 ![DigIt Start screen](https://github.com/pblsimpson3/SIW/blob/main/DigIt_start_screencapture.png)  
-https://github.com/pblsimpson3/SIW/wiki#3-dig-it-rocks-and-minerals   
+https://github.com/pblsimpson3/SIW/wiki/3-Dig-It-Rocks-&-Minerals     
 
 ## 4 Simple Machines
 ![Simple Machines Start screen](https://github.com/pblsimpson3/SIW/blob/main/SimpleMachines_start_screencapture.png)
-https://github.com/pblsimpson3/SIW/wiki#4-simple-machines   
+https://github.com/pblsimpson3/SIW/wiki/4-Simple-Machines  
+ 
 ## 5 End Review & SIW visit  
 ![End Review Game Show](https://github.com/pblsimpson3/SIW/blob/main/5_0-EndReview_GAMESHOW.jpg)  
 https://github.com/pblsimpson3/SIW/wiki/5-End-Review-&-SIW-Visit   
