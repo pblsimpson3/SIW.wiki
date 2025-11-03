@@ -5,7 +5,7 @@ The SIW Project-Based Unit (PBU) is comprised of 4 major components and an end r
 Hear an AI generated podcast, _Can AI Resurrect an Old Curriculum?_, explaining the development process and the deeper learning impact on students.   
 https://vimeo.com/1110285553    
 
-## NEW November 3, 2025
+### NEW Web Active SIW unit • November 3, 2025
 GitHub Pages version allows navigation between ALL pages of the archived SIW unit. 
 https://pblsimpson3.github.io/siw05/
 
